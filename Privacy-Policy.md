@@ -1,4 +1,4 @@
-### [Youtube Blacklist (Web Extension)](https://github.com/bamdadsabbagh/youtube-blacklist--extension)
+### [Youtube Blacklist (Web Extension)](https://github.com/bamdadfr/youtube-blacklist--extension)
 
 YouTube Blacklist does not collect any data of any kind.
 
@@ -10,7 +10,7 @@ The only time YouTube Blacklist accesses your data is for parsing incoming video
 
 The project is currently hosted on `github.com`, which is owned by **GitHub Inc**. (now a subsidiary of **Microsoft Corporation**), and thus is unrelated to YouTube Blacklist.
 
-### [Bandcamp+ (Web Extension)](https://github.com/bamdadsabbagh/bandcamp-plus--extension)
+### [Bandcamp+ (Web Extension)](https://github.com/bamdadfr/bandcamp-plus--extension)
 
 Bandcamp+ does not collect any data of any kind.
 
